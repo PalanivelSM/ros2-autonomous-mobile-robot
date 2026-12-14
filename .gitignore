@@ -1,0 +1,12 @@
+# ROS 2 generated directories
+build/
+install/
+log/
+
+# python generated files
+__pyache__
+*.pyc
+.pytest_cache/
+
+#IDE settings
+.vscode/
